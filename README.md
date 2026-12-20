@@ -1,32 +1,35 @@
-KisanConnect – AI Chatbot for Smart Farming 
+KisanConnect – AI Chatbot for Smart Farming
 
 Project Overview
 
-KisanConnect is an AI-powered multilingual agricultural assistant designed to help farmers access farming information, crop guidance and weather updates through a conversational chatbot.
+KisanConnect is an AI-powered smart farming assistant designed to help farmers access agricultural information, crop guidance, pest and disease-related assistance, and weather updates through a multilingual conversational chatbot.
 
-The project combines conversational AI and external API integrations to make agricultural information more accessible to farmers in multiple languages.
+The project aims to make farming information more accessible through AI-powered interactions and external API integrations.
 
 Key Features
 
-- Multilingual Support: Supports Kannada, English, Hindi and other languages.
-- AI-Powered Assistance: Uses Google Gemini API to generate intelligent responses to user queries.
-- Weather Updates: Integrates OpenWeatherMap API to provide weather-related information.
-- Conversational Interface: Uses Botpress to develop and manage chatbot interactions.
-- Agricultural Guidance: Provides farming-related information and assistance to users.
+- Multilingual Chatbot: Supports Kannada, English, Hindi and other languages.
+- AI-Powered Responses: Provides intelligent responses to farming-related queries.
+- Weather Updates: Provides weather-related information through API integration.
+- Agricultural Guidance: Offers assistance related to crops, pests, diseases and farming practices.
+- User-Friendly Interface: Provides a simple web-based interface for chatbot interaction.
 
-Technologies and Tools Used
+Technologies Used
 
-Technology| Purpose
-HTML| Frontend structure and interface
-Botpress| Conversational AI chatbot development
-Google Gemini API| AI-powered response generation
-OpenWeatherMap API| Weather data integration
+- HTML
+- Python
+- Flask
+- MySQL
+- JavaScript
+- Botpress
+- Google Gemini API
+- OpenWeatherMap API
 
 API Integrations
 
-- Google Gemini API: Processes user queries and generates AI-powered responses.
-- OpenWeatherMap API: Retrieves weather information to support farming-related assistance.
+- Google Gemini API: Generates AI-powered responses to user queries.
+- OpenWeatherMap API: Provides weather-related information.
 
 Project Objective
 
-To leverage artificial intelligence and conversational technology to provide accessible, multilingual agricultural assistance and support informed farming decisions.
+To leverage artificial intelligence and multilingual conversational technology to provide farmers with accessible agricultural guidance and weather information, supporting informed farming decisions.
